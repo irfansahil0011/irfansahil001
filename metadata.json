@@ -1,0 +1,7 @@
+{
+  "name": "HyperVoice Pro - Extreme Mic Booster",
+  "description": "A high-performance audio loopback tool with up to 2000% gain, vocal sharpening, and AI-enhanced clarity. Designed for extreme loudness and crispy vocal definition.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
